@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Samir Sengupta
 
+Samir Sengupta is an AI/ML engineer in New York who builds production LLM, RAG and multi-agent systems, and the infrastructure that keeps them reliable.
+
 **AI/ML Engineer · Data Scientist · Python Developer**
 MS Data Science @ Saint Peter's University · TechRxiv preprint author · KCD New York 2026 Speaker · Based in New York
 
